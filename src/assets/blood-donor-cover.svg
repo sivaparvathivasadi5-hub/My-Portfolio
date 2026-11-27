@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" fill="none">
+  <defs><linearGradient id="bg" x1="58" y1="5" x2="699" y2="389" gradientUnits="userSpaceOnUse"><stop stop-color="#251833"/><stop offset="1" stop-color="#11233B"/></linearGradient><linearGradient id="drop" x1="328" y1="87" x2="433" y2="289" gradientUnits="userSpaceOnUse"><stop stop-color="#FF9CA9"/><stop offset="1" stop-color="#E24E78"/></linearGradient></defs>
+  <rect width="760" height="390" rx="20" fill="url(#bg)"/><path d="M0 78h760M0 156h760M0 234h760M0 312h760M95 0v390m95-390v390m95-390v390m95-390v390m95-390v390m95-390v390m95-390v390" stroke="#B6C4FF" stroke-opacity=".045"/>
+  <circle cx="380" cy="194" r="142" stroke="#F0839A" stroke-opacity=".2"/><circle cx="380" cy="194" r="112" stroke="#7AAFF4" stroke-opacity=".25" stroke-dasharray="4 10"/><circle cx="380" cy="194" r="82" stroke="#F0839A" stroke-opacity=".22"/>
+  <path d="M380 104c-20 42-74 92-74 132a74 74 0 1 0 148 0c0-40-54-90-74-132Z" fill="url(#drop)"/><path d="M354 211v53m-26-26h53" stroke="#FFF1F4" stroke-width="9" stroke-linecap="round"/><circle cx="234" cy="112" r="4" fill="#86BEFF"/><circle cx="521" cy="272" r="4" fill="#F48AA1"/>
+  <text x="38" y="49" fill="#F3C4D0" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">BLOOD DONOR FINDER</text><text x="632" y="350" fill="#91A2C2" font-family="monospace" font-size="10" letter-spacing="2">COMMUNITY / CARE</text>
+</svg>

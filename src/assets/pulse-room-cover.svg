@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" fill="none">
+  <defs><linearGradient id="bg" x1="48" y1="8" x2="710" y2="385" gradientUnits="userSpaceOnUse"><stop stop-color="#1B1937"/><stop offset="1" stop-color="#10243A"/></linearGradient><linearGradient id="bars" x1="222" y1="190" x2="538" y2="190" gradientUnits="userSpaceOnUse"><stop stop-color="#A58AFF"/><stop offset="1" stop-color="#66BBF4"/></linearGradient></defs>
+  <rect width="760" height="390" rx="20" fill="url(#bg)"/><circle cx="380" cy="193" r="153" stroke="#A795FA" stroke-opacity=".14"/><circle cx="380" cy="193" r="119" stroke="#75B9F2" stroke-opacity=".15" stroke-dasharray="3 10"/><rect x="92" y="75" width="576" height="242" rx="18" fill="#0B1120" fill-opacity=".72" stroke="#8C83CD" stroke-opacity=".35"/>
+  <circle cx="380" cy="184" r="60" fill="#9B82EF" fill-opacity=".16" stroke="#A892FF" stroke-opacity=".5"/><path d="M370 155v58l48-29-48-29Z" fill="#CBBEFF"/>
+  <path d="M229 183v22m23-44v66m23-84v102m24-73v45m24-62v80m24-104v128m24-77v27m24-59v91m24-114v137m24-87v37m24-58v78m24-98v118m24-73v28" stroke="url(#bars)" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <text x="38" y="47" fill="#C8BDF5" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">PULSEROOM</text><text x="610" y="350" fill="#91A2C2" font-family="monospace" font-size="10" letter-spacing="2">LISTEN TOGETHER</text>
+</svg>
